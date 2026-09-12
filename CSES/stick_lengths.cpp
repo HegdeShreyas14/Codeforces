@@ -13,7 +13,6 @@ void solve(){
     }
     cout<<tot;
 }
-
 int main(){
     int tt = 1;
     while(tt--){
