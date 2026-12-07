@@ -5,7 +5,10 @@ using namespace std;
 #define all(x) (x).begin(), (x).end()
 
 void solve() {
-    
+    int a,b,c;cin>>a>>b>>c;
+    if(a == b && b == c) cout<<"NO"<<endl;
+    else if(abs(a - b) == 1 && abs(b - c) == 1) cout<<"YES"<<endl;
+    else cout<<"NO\n";
 }
 
 int main() {
