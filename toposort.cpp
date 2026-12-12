@@ -14,3 +14,8 @@ bool dfs(int node , vector<int>& vis, vector<int>& pathvis , vector<vector<int>>
     pathvis[node] = 0;
     return false;
 }
+
+
+bool kahns(int node , vector<int>& vis , vector<int>& pathvis , vector<vector<int>>& adj){
+
+}
