@@ -5,7 +5,11 @@ using namespace std;
 #define all(x) (x).begin(), (x).end()
 
 void solve() {
-    
+    int n; cin>>n;
+    string s; cin>>s;
+    int i = 0;
+    while(i < n && s[i] == s[0]) i++;
+        cout<<i<<'\n';
 }
 
 int main() {
